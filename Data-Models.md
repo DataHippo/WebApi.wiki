@@ -2,7 +2,7 @@
 Simple data model used to index apartments. Example:
 ```javascript
 {
-    "_id" : "18518194",
+    "_id" : "airbnb18518194",
     "url" : "https://www.airbnb.es/rooms/18518194",
     "provider": "airbnb",
     "lnglat" : {
@@ -21,8 +21,6 @@ Simple data model used to index apartments. Example:
 
 `url`: String, required.
 
-`provider`: String, required.
-
 `lnglat`: Geopoint, required. `type` must be "Point", and `coordinates` are [longitude, latitude] as float type.
 
 `author`: String, required.
@@ -33,32 +31,35 @@ Simple data model used to index apartments. Example:
 Extended apartment model with apartment's scrapped information. Example:
 ```javascript
 {
-    "_id" : "100009",
-    "user_id" : "386933",
-    "provider" : "airbnb",
-    "curr" : "EUR",
-    "price" : 39,
-    "price_usd" : 41,
-    "reviews" : 12,
+    "_id" : "airbnb4224418",
+    "img" : "https://a0.muscache.com/im/pictures/53073874/6b5ff620_original.jpg?aki_policy=medium",
+    "url" : "https://www.airbnb.es/rooms/4224418",
+    "capacity" : 2,
     "lnglat" : {
-        "type" : "Point",
-        "coordinates" : [
-            -1.899254159609465,
-            43.32194113611966
-        ]
-    }
-    "license" : "HUTT-008121",
-    "date_ins" : ISODate("2016-12-24T11:57:43.933Z"),
-    "date_rev" : ISODate("2016-12-24T11:57:43.933Z"),
-    "rate" : 98,
-    "capacity" : 7,
-    "min_nights" : 3,
-    "url" : "https://www.airbnb.es/rooms/100009",
-    "rooms" : 3,
-    "beds" : 5,
-    "bathrooms" : 2,
-    "room_type": "entire_room",
-    "author": "your_user"
+        "coordinates" : [ 
+            -1.72037558286377, 
+            41.7765828387632
+        ],
+        "type" : "Point"
+    },
+    "room_type" : "entire_home",
+    "requires_license" : true,
+    "date" : {
+        "found" : ISODate("2017-08-14T02:12:39.360Z"),
+        "revised" : ISODate("2017-09-02T19:18:07.305Z")
+    },
+    "min_nights" : 1,
+    "license" : null,
+    "reviews" : 62,
+    "name" : "Loft rural",
+    "country_code" : "ES",
+    "user" : {
+        "url" : "/users/show/21923241",
+        "img" : "https://a0.muscache.com/im/pictures/1222ed23-2d99-49ac-88f9-401276cbe750.jpg?aki_policy=profile_x_medium",
+        "id" : "airbnb21923241",
+        "name" : "Ramón"
+    },
+    "beds" : 1
 }
 
 ```
@@ -66,8 +67,6 @@ Extended apartment model with apartment's scrapped information. Example:
 `_id`: String, required.
 
 `url`: String, required.
-
-`provider`: String, required.
 
 `user_id`: String, required.
 
